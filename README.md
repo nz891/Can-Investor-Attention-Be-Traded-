@@ -36,7 +36,10 @@ supported.**
   the filter, and inflated pooled t-statistics (3.81 → 1.22)
 - Known limitation: survivorship bias from using today's index members
 
-
+## Files
+- `notebook.ipynb`: full pipeline (data → cleaning → strategy → backtest → diagnostics)
+- `nada report.pdf`: write-up with hypothesis, methodology defence and pitfall checklist
+- 
 ## Tools
 Python, pandas, NumPy, statsmodels, matplotlib, pytrends, yfinance
 
