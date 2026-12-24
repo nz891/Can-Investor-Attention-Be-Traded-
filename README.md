@@ -17,7 +17,8 @@ return over the next two weeks, building on Da, Engelberg & Gao (2011), *In Sear
   checked separately before and after a fixed split on 1 June 2024
 
 ## Key results
-| Period | Strategy (net) | Benchmark | Sharpe (strat / bench) 
+| Period | Strategy (net) | Benchmark | Sharpe (strat / bench) |
+|---|---|---|---|
 | In-sample | 59.0% | 29.7% | 0.98 / 0.76 |
 | Out-of-sample | 108.8% | 77.1% | 1.79 / 1.87 |
 
