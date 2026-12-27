@@ -1,11 +1,13 @@
 # Can Investor Attention Be Traded?
 ### Search-attention signals and two-week returns in the S&P 100
 
-Investors pile into whatever is popular, especially during the current AI boom. Can an
-outsider make money by spotting that attention and following the crowd?
-This project tests whether a sudden rise in Google searches for a company predicts its stock
+With the current AI boom, a familiar debate is back: is investor enthusiasm irrational
+exuberance, or a rational bet on future growth? This influenced the decsion to create my project.
+If attention does move prices, can an outsider profit by spotting it early? 
+I test whether a sudden rise in Google searches for a company predicts its stock
 return over the next two weeks, building on Da, Engelberg & Gao (2011), *In Search of Attention*.
 
+📄 **[Read the full report](report.pdf)** · 📓 **[View the notebook](notebook.ipynb)**
 ## Method
 - **Universe:** 101 current S&P 100 constituents, Oct 2021 – Aug 2026 (258 weeks)
 - **Signal:** a "spike" is a week when search interest is more than 2 standard deviations above
